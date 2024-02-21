@@ -1,0 +1,2 @@
+    .global
+the global label

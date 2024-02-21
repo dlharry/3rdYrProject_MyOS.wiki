@@ -1,7 +1,8 @@
 Welcome to the 3rdYrProject_MyOS wiki!
 树莓派4b的操作系统
 
-[LINKER](https://ftp.gnu.org/old-gnu/Manuals/ld-2.9.1/html_mono/ld.html#SEC6)
+[LINKER](https://ftp.gnu.org/old-gnu/Manuals/ld-2.9.1/html_mono/ld.html#SEC6)  
+referencing .text.boot first and using the KEEP(), we ensure the .text section starts with our assembly code. That means our first instruction starts at 0x80000, which is exactly where the RPi4 will look for it when it boots. Our code will be run.
 
 [2024.2.4](https://github.com/dlharry/3rdYrProject_MyOS/wiki/2024.2.4)
 

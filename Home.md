@@ -1,7 +1,7 @@
 Welcome to the 3rdYrProject_MyOS wiki!
 树莓派4b的操作系统
 
-[LINKER] (https://ftp.gnu.org/old-gnu/Manuals/ld-2.9.1/html_mono/ld.html#SEC6)
+[LINKER](https://ftp.gnu.org/old-gnu/Manuals/ld-2.9.1/html_mono/ld.html#SEC6)
 
 [2024.2.4](https://github.com/dlharry/3rdYrProject_MyOS/wiki/2024.2.4)
 

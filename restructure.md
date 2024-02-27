@@ -28,9 +28,9 @@ All address mapped in headers from [Raspberrypi processor documentation](https:/
 `gpio.h` define `REGS_GPIO` for gpio regs memory  
 
 `common.h` define some useful data type  
-`gpio.h` define user gpio functions
-`mini_uart.h` define uart functions
-`mm.h` memory management header file
+`gpio.h` define user gpio functions  
+`mini_uart.h` define uart functions  
+`mm.h` memory management header file  
 `utils.h` define utils functions
 
 

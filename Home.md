@@ -9,3 +9,5 @@ referencing .text.boot first and using the KEEP(), we ensure the .text section s
 [2024.2.4](https://github.com/dlharry/3rdYrProject_MyOS/wiki/2024.2.4)
 
 [ssh网线连接](https://github.com/dlharry/3rdYrProject_MyOS/wiki/4b-2022%E2%80%9001%E2%80%9028%E2%80%90raspios%E2%80%90bullseye%E2%80%90arm64.img-%E7%BD%91%E7%BA%BFssh%E8%BF%9E%E6%8E%A5)
+
+[restructure](https://github.com/dlharry/3rdYrProject_MyOS/wiki/restructure)

@@ -35,3 +35,5 @@ Setting up pagind is setting those entries, 4 table entries used for 2mb page tr
 2nd entry (page upper directory table address, 0, 1)  
 3rd entry (page middle directory table address, 0, 1)
 4th entry (2m physical page, 1(10), r(7), u(6), attr(2-4), 1(1), 1(0)) bits 2-4 attr specifies memory attribute it points to, actually the index in memory attribute indrection register. Bit 6 indicates whether or not the program in el0 can access the memory, if it's 1 then user program can access the memory, otherwise only the program in el1/higher can access. Bit 7 represents readonly/read&write, if it's 1 meaning the memory it points to is read only memory otherwise it's readable and writable. Bit 10 is accessed bit, set to 1 otherwise we will get an exception if we access the memory.
+
+setup_vm and enable_mmu

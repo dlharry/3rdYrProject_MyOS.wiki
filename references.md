@@ -1,1 +1,2 @@
 https://en.wikipedia.org/wiki/Barebone_computer
+https://en.wikipedia.org/wiki/Raspberry_Pi#Block_diagram
